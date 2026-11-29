@@ -39,6 +39,7 @@ def aggregate_check(detail_name, aggregate_name, keys, measures, count_key='seed
 
 def main():
     manifest = json.loads((BASE / 'manifest.json').read_text())
+    snapshot = json.loads((BASE / 'snapshot.json').read_text())
     for name, expected in manifest['files'].items():
         raw = (ROOT / name).read_bytes()
         assert len(raw) == expected['bytes'], name
@@ -46,12 +47,15 @@ def main():
 
     run_rows = rows('runs.csv')
     complete = [r for r in run_rows if r['status'] == 'completed' and int(r['step']) == 30000]
-    assert len(complete) == 99
-    assert len(run_rows) == 102
-    assert len(rows('text_diagnostics.csv')) == 3
+    completed_count = snapshot['completed_main_trainings']
+    diagnostic_count = snapshot['completed_conditional_diagnostics']
+    assert len(complete) == completed_count
+    assert len(run_rows) == completed_count + diagnostic_count
+    assert len(rows('text_diagnostics.csv')) == diagnostic_count
     pending = rows('remaining_trainings.csv')
-    assert len(pending) == len({r['training_id'] for r in pending}) == 18
-    assert sum(int(r['completed']) for r in rows('queue_progress.csv')) == 99
+    assert len(pending) == len({r['training_id'] for r in pending}) == snapshot['remaining_main_trainings']
+    assert completed_count + len(pending) == snapshot['planned_main_trainings'] == 117
+    assert sum(int(r['completed']) for r in rows('queue_progress.csv')) == completed_count
     assert sum(int(r['planned']) for r in rows('queue_progress.csv')) == 117
 
     aggregate_check('new_controls_per_seed.csv', 'new_controls_aggregate.csv', ['task', 'method'],
@@ -104,7 +108,7 @@ def main():
     close(math.comb(12, 3)/4095, Fraction(44, 819))
 
     print(json.dumps({'status': 'verified', 'hashed_files': len(manifest['files']),
-                      'main_trainings': 99, 'diagnostics': 3, 'remaining': 18,
+                      'main_trainings': completed_count, 'diagnostics': diagnostic_count, 'remaining': len(pending),
                       'checks': ['file hashes', 'queue counts', 'per-seed means and sample SD',
                                  'paired same-seed differences and t intervals',
                                  'text test aggregates', 'matched stress aggregates', 'binomial arithmetic']}))

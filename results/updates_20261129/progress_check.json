@@ -1,0 +1,17 @@
+{
+  "checked_moscow": "2026-11-29T15:16:33+03:00",
+  "queue_status": "running",
+  "preservation_status": "ok",
+  "completed_main_trainings": 113,
+  "completed_conditional_diagnostics": 3,
+  "active_training": "dag/Diffuser-serial/seed71",
+  "active_step": 9250,
+  "planned_steps": 30000,
+  "elapsed_seconds_at_last_metric": 333.4402333628386,
+  "remaining_including_active": [
+    "dag/Diffuser-serial/seed71",
+    "dag/F4-bin-serial/seed71",
+    "dag/F4-exp/seed71",
+    "dag/F4-geo/seed71"
+  ]
+}

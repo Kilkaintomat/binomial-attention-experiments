@@ -1,5 +1,1 @@
 training_id,phase,task,method,seed,status_at_snapshot
-dag/Diffuser-serial/seed71,author_comparisons,dag,Diffuser-serial,71,in_progress
-dag/F4-bin-serial/seed71,author_comparisons,dag,F4-bin-serial,71,pending
-dag/F4-exp/seed71,matched_weights,dag,F4-exp,71,pending
-dag/F4-geo/seed71,matched_weights,dag,F4-geo,71,pending

@@ -1,0 +1,62 @@
+{
+  "new_controls_per_seed.csv": {
+    "input_csv_sha256": "c14d98bc0aede6b1ad37ab014ab41d30cc83cc14e9abc1a000dce5cc7f25b590",
+    "input_name": "new_controls_per_seed.csv",
+    "selection": "all rows",
+    "exported_rows": 102
+  },
+  "new_controls_aggregate.csv": {
+    "input_csv_sha256": "87712fb63f434dfde7c8585cb5262fa7314e7da20b86e7350a2a696404d661fe",
+    "input_name": "new_controls_aggregate.csv",
+    "selection": "all rows",
+    "exported_rows": 24
+  },
+  "new_paired_seed_differences.csv": {
+    "input_csv_sha256": "d93a8574b675cb676525d58be5f7c8f79a761a5f82da48382e8c3d5c3ce67783",
+    "input_name": "new_paired_seed_differences.csv",
+    "selection": "all rows",
+    "exported_rows": 3
+  },
+  "additional_paired_per_seed.csv": {
+    "input_csv_sha256": "b2529cb42ae8f16db5873361aeabdb8ef78559264faafebd0621a6eaa9e8abf2",
+    "input_name": "additional_paired_per_seed.csv",
+    "selection": "explicit subset described in report",
+    "exported_rows": 36
+  },
+  "additional_paired_seed_intervals.csv": {
+    "input_csv_sha256": "2c9c98afc3670fdd3c3df3f1b2b24248f958e15abb675bd873bdb96029923f7e",
+    "input_name": "additional_paired_seed_intervals.csv",
+    "selection": "explicit subset described in report",
+    "exported_rows": 9
+  },
+  "text_order_per_seed.csv": {
+    "input_csv_sha256": "03b80fa1abb8db4c4b0b5fb7c44b4f2fa584dda53f82a0f3e7802269d8ba80fc",
+    "input_name": "text_order_per_seed.csv",
+    "selection": "all rows",
+    "exported_rows": 12
+  },
+  "text_order_aggregate.csv": {
+    "input_csv_sha256": "fd9fe524c108d937707d4037787363b15770ff896bf98e819c0c5de8e63d6911",
+    "input_name": "text_order_aggregate.csv",
+    "selection": "all rows",
+    "exported_rows": 4
+  },
+  "matched_l48_per_seed.csv": {
+    "input_csv_sha256": "f636d05bd995b604972e33fa507238030d7f8fb331c0028ed7f8ddc8622efa5d",
+    "input_name": "matched_original_ids_per_seed.csv",
+    "selection": "explicit subset described in report",
+    "exported_rows": 70
+  },
+  "matched_l48_aggregate.csv": {
+    "input_csv_sha256": "9d3e2320f2bd7c3dee1b30317d39136e144d5b4be6c61a69cd9629f3f1bfc0c1",
+    "input_name": "matched_original_ids_aggregate.csv",
+    "selection": "explicit subset described in report",
+    "exported_rows": 20
+  },
+  "runs.csv": {
+    "input_csv_sha256": "f8e5bf48f54e0eacdfc7ad972ed373bbd403d609d8530c25537b6a6dd48e9408",
+    "input_name": "runs.csv",
+    "selection": "all rows",
+    "exported_rows": 102
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "status": "frozen before new author-model tests",
+  "source_commit": "72a0914",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "models": [
+    "MAGNA",
+    "Diffuser-serial",
+    "F4-bin-serial"
+  ],
+  "families": [
+    "er",
+    "dag"
+  ],
+  "steps": 30000,
+  "batch_size": 64,
+  "width": 128,
+  "heads": 4,
+  "layers": 4,
+  "new_validation_search_budget": 0,
+  "learning_rate": {
+    "er": 0.001,
+    "dag": 0.0003
+  },
+  "choice": "fixed published F4-bin LR, identical for each new pair; no test-based adjustment",
+  "MAGNA": {
+    "upstream": "b37162830b5fe2582316390ca7853b4f30bbd129",
+    "alpha": 0.15,
+    "hops": 4,
+    "feature_dropout": 0,
+    "attention_dropout": 0,
+    "edge_dropout": 0,
+    "internal_ffn_dropout": 0.1,
+    "topk": -1,
+    "adaptations": [
+      "original five reachability node features and directed incoming mask",
+      "four width128 heads4 layers instead of citation-network defaults",
+      "same target-node readout as composed",
+      "feature/attention/edge dropout disabled as in comparator; author internal FFN dropout retained",
+      "dense backend verified against author DGL outputs and all gradients"
+    ]
+  },
+  "Diffuser": {
+    "upstream": "e6ce388a2e80665a62b609627508b91a74b7ca2c",
+    "alpha": 0.1,
+    "hops": 5,
+    "attention_dropout": 0,
+    "hidden_dropout": 0,
+    "layer_norm_eps": 1e-05,
+    "block_linear_init_std": 0.02,
+    "adaptations": [
+      "shared lossless node/edge/query sequence; 7-bit names drawn from all128 during training",
+      "shared sinusoidal positions, embedding and query-token readout",
+      "four width128 heads4 blocks",
+      "same sparse positional pattern for both methods; window16 random8 global16 max1024",
+      "dense masked backend; no claim of author sparse-kernel runtime",
+      "dropout disabled for both compared methods",
+      "full operator and gradients verified against author source"
+    ]
+  },
+  "memory_policy": "profile each architecture to250 preserving30000-step schedule; no silent truncation or effective-batch reduction"
+}

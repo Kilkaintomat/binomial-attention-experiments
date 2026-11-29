@@ -1,0 +1,29 @@
+{
+  "snapshot_moscow": "2026-11-29T10:40:29.416880+03:00",
+  "planned_main_trainings": 117,
+  "completed_main_trainings": 99,
+  "completed_conditional_diagnostics": 3,
+  "remaining_main_trainings": 18,
+  "active_training_at_snapshot": "dag/Diffuser-serial/seed53",
+  "queue_status": "running",
+  "evening_snapshot_moscow": "2026-11-28T21:30:01+03:00",
+  "review_drafts_ready_moscow": "2026-11-28T23:00:00+03:00",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "observed_machine_hours": 34.037954374551774,
+  "rate_rub_hour": 28,
+  "observed_machine_cost_estimate_rub": 953.0627224874497,
+  "actual_rental_charges_rub": null,
+  "cost_excludes": [
+    "rental before observed window",
+    "separately priced traffic"
+  ],
+  "remaining_full_training_hours_by_matching_medians": 5.490321602648247,
+  "eta_interpretation": "counts full active run; before final tests and transfer; estimate, not a deadline",
+  "published_base_commit": "8951834ea51dfcf879a7bb67aaff14d25771cd25",
+  "data_hashes": {
+    "maze": "cc9d4a77297250f178f77c206e0b7c24254a62689d33b2e53e937d88b9c6a0cb",
+    "graphs": "cf5ce937d591c8eea2e497f3bcef3bb111c2a7a9f5a2f6e5bfdaeb54921b0155",
+    "serialization": "4433523cc522bc8d50f6ae3b29971815efa5cdadef392d1be0bc7b1ca423b836",
+    "text": "d3128d83d51373f6aa5503afcff28d41ea8f63188dfcf51a0b28ee6c112f6189"
+  }
+}

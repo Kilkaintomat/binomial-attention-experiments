@@ -1,0 +1,4 @@
+task,seeds,learned_minus_uniform_pp,seed_t_lower95_pp,seed_t_upper95_pp,interval
+dag,5,0.10067114093959732,-0.08566745672483224,0.2870097386040269,paired seed variation; small-n t interval; separate object-bootstrap intervals in pair files
+er,5,0.9678041256988625,0.48003252223363724,1.4555757291640878,paired seed variation; small-n t interval; separate object-bootstrap intervals in pair files
+maze,5,53.440000000000005,51.84119185478749,55.03880814521252,paired seed variation; small-n t interval; separate object-bootstrap intervals in pair files

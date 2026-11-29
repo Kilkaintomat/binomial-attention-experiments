@@ -1,0 +1,50 @@
+{
+  "tag": "arr8329-campaign-2026-11-29",
+  "main_trainings": 117,
+  "diagnostics": 3,
+  "evaluation_groups": 123,
+  "completed_run_checkpoints": 240,
+  "auxiliary_checkpoints": 4,
+  "assets": [
+    {
+      "name": "01-code-results.tar.zst",
+      "bytes": 143067494,
+      "sha256": "817356bb9d14cb9e8f5d56faf5c0a15533356316b2e144bff0c77027430643ab",
+      "files": 16749
+    },
+    {
+      "name": "02-synthetic-data.tar.zst",
+      "bytes": 45964982,
+      "sha256": "d79f4f47f4a6072f8ddc6fafc7db5a3608fbaa8a363a5421d57c664088db4e5f",
+      "files": 848
+    },
+    {
+      "name": "03-checkpoints-maze.tar.zst",
+      "bytes": 220010886,
+      "sha256": "1bab3c08da6efe64af880842ef1759534fb91f60de677c666efe1876547cb9a4",
+      "files": 34
+    },
+    {
+      "name": "04-checkpoints-graphs.tar.zst",
+      "bytes": 903412329,
+      "sha256": "b5284ee8f1d08bd95166e7a1ff125a0e92d35ed850eb84ed144e0b342f4f2f8d",
+      "files": 120
+    },
+    {
+      "name": "05-checkpoints-authors.tar.zst",
+      "bytes": 503531338,
+      "sha256": "5c114e5408e60238659a6bfdfe830f0ed62d004af018562e0c6bd72484b78dc1",
+      "files": 60
+    },
+    {
+      "name": "06-checkpoints-text.tar.zst",
+      "bytes": 265847183,
+      "sha256": "47319519a0102b74668294e4ebbed1f9ac9676a1f41989c5084fae2578268a62",
+      "files": 30
+    }
+  ],
+  "total_archive_bytes": 2081834212,
+  "uncompressed_payload_files": 17840,
+  "uncompressed_payload_bytes": 2809058118,
+  "verification": "All six archives extracted and every manifest entry verified with SHA-256."
+}

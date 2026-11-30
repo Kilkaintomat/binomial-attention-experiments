@@ -17,7 +17,7 @@ from .magna import MAGNABlock
 
 def stock_config(raw):
     allowed={field.name for field in fields(Config)}
-    if set(raw)-allowed-{'routing'}:
+    if set(raw)-allowed-{'routing','architecture','train_sets','microbatch','protocol_sha256'}:
         raise ValueError('Unknown archived config field')
     return Config(**{k:v for k,v in raw.items() if k in allowed}).validate()
 

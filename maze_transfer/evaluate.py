@@ -41,6 +41,8 @@ def checkpoint(method,seed):
         assert result['source_sha256']==state['source_sha256'] and result['config']==raw
         assert raw.get('routing','learned')==('uniform' if method=='F4-uniform' else 'learned')
         assert raw['method']==('recurrent' if method=='R64-one' else 'binomial') and raw['hops']==16
+    else:
+        assert raw["architecture"]==method and raw["hops"]==16 and prov["data_hash"]==result["data_hash"]
     c=stock_config(raw)
     return directory,state,prov,c
 

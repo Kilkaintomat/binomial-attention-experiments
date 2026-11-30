@@ -1,13 +1,14 @@
 """Validated, hashable run specifications."""
 import hashlib
 import json
+import os
 from dataclasses import asdict, dataclass, fields
 from pathlib import Path
 
 
 METHODS = ("onehop", "binomial", "exponential_truncated", "finite_geometric",
            "learned_polynomial", "recurrent")
-ROOT = Path("experiments/transport_reasoning")
+ROOT = Path(os.environ.get("TRANSPORT_OUTPUT_ROOT", "experiments/transport_reasoning"))
 
 
 @dataclass

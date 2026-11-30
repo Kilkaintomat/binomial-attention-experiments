@@ -30,7 +30,8 @@ def environment():
             "gpu_model":torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,
             "gpu_memory_bytes":torch.cuda.get_device_properties(0).total_memory if torch.cuda.is_available() else None,
             "commit":os.environ.get("TRANSPORT_COMMIT") or None,"source_sha256":source_hash(),
-            "scheduler_job_id":os.environ.get("SLURM_JOB_ID"),"dtype":"float32",
+            "scheduler_job_id":os.environ.get("SLURM_JOB_ID"),
+            "dedicated_gpu_instance":os.environ.get("TRANSPORT_DEDICATED_GPU") == "1","dtype":"float32",
             "backend":"dense_masked_generic_action","coefficient_sharing":"one vector per block shared across heads",
             "tf32":False,"threads":torch.get_num_threads()}
 
@@ -40,7 +41,8 @@ def setup(c):
     random.seed(c.seed); np.random.seed(c.seed); torch.manual_seed(c.seed)
     if c.device=="cuda":
         if not torch.cuda.is_available(): raise RuntimeError("CUDA requested but unavailable")
-        if not os.environ.get("SLURM_JOB_ID"): raise RuntimeError("GPU runs require a scheduler allocation")
+        if not os.environ.get("SLURM_JOB_ID") and os.environ.get("TRANSPORT_DEDICATED_GPU") != "1":
+            raise RuntimeError("GPU runs require a scheduler allocation or explicit TRANSPORT_DEDICATED_GPU=1 on a dedicated instance")
         torch.cuda.manual_seed_all(c.seed)
         torch.backends.cuda.matmul.allow_tf32=False
         torch.backends.cudnn.allow_tf32=False

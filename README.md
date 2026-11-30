@@ -1,5 +1,7 @@
 # Binomial attention: эксперименты и результаты
 
+**Maze, 30 ноября 2026.** Сравнение F4, MAGNA и Diffuser включает 25 новых обучений, перенос между размерами и генераторами и отдельную проверку изменений на фиксированных весах. На новых DFS 16×16 графовая F4 с нормализованными координатами решила 21,30% лабиринтов, MAGNA с двумя правками — 19,40%. [Основной отчёт](https://github.com/Kilkaintomat/binomial-attention-experiments/blob/maze-transfer-2026-11-30/REPORT_MAZE_TRANSFER_RU.md) · [Проверка правок](https://github.com/Kilkaintomat/binomial-attention-experiments/blob/maze-transfer-2026-11-30/REPORT_MAZE_FIXES_RU.md) · [Скачать веса и предсказания](https://github.com/Kilkaintomat/binomial-attention-experiments/releases/tag/maze-transfer-2026-11-30)
+
 Публичный исследовательский снимок сравнения binomial, exponential, geometric и learned polynomial attention с one-hop и recurrent моделями на Maze и Sudoku. Завершены **60 основных и 20 дополнительных MLP-обучений по 30 000 обновлений**, по пять seeds на условие. Основной снимок от 10 октября 2026 дополнен финальными MLP-результатами 11 октября 2026.
 
 **[Финальные результаты MLP](REPORT_MLP_FINAL_RU.md)** · **[Большой подробный отчёт на русском](REPORT_RU.md)** · **[Все таблицы запусков](docs/EXPERIMENT_TABLES_RU.md)** · **[Исходная серия CSV](results/tables/results.csv)**

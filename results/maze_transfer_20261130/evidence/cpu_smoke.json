@@ -1,0 +1,27 @@
+{
+  "loss": 0.8358093798160553,
+  "solved_rate": 0.0,
+  "exact_match": 0.0,
+  "count": 16,
+  "evaluation_seconds": 0.006468834006227553,
+  "inference_seconds_per_example": 0.00031504831349593587,
+  "inference_peak_memory_bytes": null,
+  "buckets": {
+    "short": {
+      "count": 14,
+      "solved_rate": 0.0
+    },
+    "long": {
+      "count": 2,
+      "solved_rate": 0.0
+    }
+  },
+  "vertex_f1": 0.022222222222222223,
+  "vertex_iou": 0.011235955056179775,
+  "broken_fraction": 1.0,
+  "branch_fraction": 0.0,
+  "split": "test",
+  "checkpoint_step": 6,
+  "data_hash": "3b9232efe9da19dbc0957f0a9f4dc7628dbf6aa05801210dff8150a488c752b9",
+  "checkpoint_filename": "checkpoint_best.pt"
+}

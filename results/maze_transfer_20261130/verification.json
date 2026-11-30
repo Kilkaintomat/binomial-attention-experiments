@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "expected_evaluations": 370,
+  "individually_verified_predictions": 370000,
+  "missing": [],
+  "missing_count": 0,
+  "registered_splits": 14,
+  "unique_ids_per_size": {
+    "8": 115000,
+    "12": 53000,
+    "16": 3000
+  },
+  "verified_evaluations": 370
+}

@@ -1,0 +1,69 @@
+{
+  "dtype_probes": "float32 CPU",
+  "padded_controls": [
+    {
+      "disconnected_64_to_256_max_absolute_logit_error_float64": 0.0,
+      "method": "MAGNA-graph",
+      "seed": 11
+    },
+    {
+      "disconnected_64_to_256_max_absolute_logit_error_float64": 0.0,
+      "method": "Diffuser-seq",
+      "seed": 11
+    },
+    {
+      "disconnected_64_to_256_max_absolute_logit_error_float64": 0.0,
+      "method": "F4-graph",
+      "seed": 11
+    },
+    {
+      "disconnected_64_to_256_max_absolute_logit_error_float64": 0.0,
+      "method": "F4-seq",
+      "seed": 11
+    }
+  ],
+  "positional_support": {
+    "12": {
+      "horizontal_fraction": 1.0,
+      "horizontal_open_directed": 142950,
+      "horizontal_supported_directed": 142950,
+      "vertical_fraction": 0.5246137714085984,
+      "vertical_open_directed": 143050,
+      "vertical_supported_directed": 75046
+    },
+    "16": {
+      "horizontal_fraction": 1.0,
+      "horizontal_open_directed": 254808,
+      "horizontal_supported_directed": 254808,
+      "vertical_fraction": 0.03673312643029562,
+      "vertical_open_directed": 255192,
+      "vertical_supported_directed": 9374
+    },
+    "8": {
+      "horizontal_fraction": 1.0,
+      "horizontal_open_directed": 62750,
+      "horizontal_supported_directed": 62750,
+      "vertical_fraction": 1.0,
+      "vertical_open_directed": 63250,
+      "vertical_supported_directed": 63250
+    }
+  },
+  "protocol_sha256": "d03e62f77a774ae844a81a6bd440ae43f3fff18fe8ba30c88075568944179bc6",
+  "stock_batch_bitwise": {
+    "12": {
+      "mask": true,
+      "x": true,
+      "y": true
+    },
+    "16": {
+      "mask": true,
+      "x": true,
+      "y": true
+    },
+    "8": {
+      "mask": true,
+      "x": true,
+      "y": true
+    }
+  }
+}

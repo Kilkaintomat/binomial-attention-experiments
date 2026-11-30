@@ -1,0 +1,25 @@
+{
+  "version": "maze-fix-validation-20261130-v1",
+  "parent": "e3cd23a37753b0c0250ac18d12a1826f9ce2eb83",
+  "purpose": "Exploratory paired validation of fixed inference changes to models trained only on original DFS 8x8. No fitting, checkpoint selection or test-set reuse.",
+  "methods": ["Diffuser-seq", "MAGNA-graph", "F4-graph", "F4-seq"],
+  "seeds": [11, 23, 37, 53, 71],
+  "dataset_seeds": {"8": 37081108, "12": 37081112, "16": 37081116},
+  "count_per_size": 1000,
+  "data": "New DFS with uniform distinct endpoints; use registered generator and D4 canonical exclusion against every old split and all new accepted IDs at that size, shards of 250.",
+  "horizons": [16, 32],
+  "primary_horizon": 32,
+  "inputs": {
+    "scale_coordinates": "Multiply both raw coordinates by 7/(S-1) before the linear embedding and original 2D sinusoids. Identity at S=8.",
+    "grid_neighbors": "Union original sequence mask with both directions of all 4-neighbor geometric edges, independently of walls, start, goal and labels. Identity at S=8. Same intervention in sequence control F4.",
+    "size_alpha": "Set MAGNA restart probability in each block to 0.15*8/S (0.15, 0.10, 0.075). Preserve corridor graph.",
+    "factorial": "Native and coordinate scaling for every method; cross with grid_neighbors in sequences and size_alpha in MAGNA. At size 8 all variants are identical and evaluated once."
+  },
+  "decoding": {
+    "native": "logit >= 0",
+    "known_endpoints": "Use native threshold and set input start and goal positive",
+    "loss_weight_threshold": "logit >= log(2.624768496230807), the positive-class weight in training; independent of endpoint rule"
+  },
+  "metrics": "Primary exact whole path. Cell F1 pooled within seed. Report mean, paired change vs native (same IDs/seed/size/horizon) and 95% two-sided t interval over five model seeds. Exploratory intervals are unadjusted across conditions; keep all variants.",
+  "batch": 64
+}

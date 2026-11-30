@@ -1,0 +1,28 @@
+{
+  "version": "maze-transfer-20261130-v1",
+  "base_commit": "12e4d7a97b2170d3a679cbb5d26db905115396d9",
+  "source_series": "november-20261129",
+  "original_data_hash": "cc9d4a77297250f178f77c206e0b7c24254a62689d33b2e53e937d88b9c6a0cb",
+  "seeds": [11,23,37,53,71],
+  "sizes": [8,12,16], "horizons": [16,32],
+  "sets": {"dfs12": 2026113012, "dfs16": 2026113016, "wilson8": 2026120108, "wilson12": 2026120112, "wilson16": 2026120116, "long8": 2026120208, "pool8": 2026120308, "pool12": 2026120312},
+  "test_count": 1000, "long_filter": "L>32 edges",
+  "rng": "NumPy default_rng SeedSequence([set seed, deterministic shard index]); D4 exclusions across all accepted data at each size; holdouts reserved before pools",
+  "stages": [
+    {"models":["F4-graph"],"train":"original DFS8","test":["dfs8","dfs12","dfs16"]},
+    {"models":["MAGNA-graph","Diffuser-seq","F4-seq"],"train":"original DFS8","test":["dfs8","dfs12","dfs16"]},
+    {"models":["F4-mix","F4-pool8"],"train":"50k DFS8 + 50k DFS12 vs 100k DFS8. Shared first 50k DFS8. Alternate homogeneous batches starting at 8.","test":["dfs8","dfs12","dfs16"]},
+    {"models":["F4-graph","MAGNA-graph","Diffuser-seq","F4-seq"],"test":["wilson8","wilson12","wilson16"]},
+    {"models":["F4-graph","F4-uniform","R64-one","MAGNA-graph","Diffuser-seq","F4-seq"],"test":["long8"],"additional_original_dfs8":["F4-uniform","R64-one"]}
+  ],
+  "new_training":{"steps":30000,"effective_batch":64,"width":128,"layers":4,"heads":4,"train_horizon":16,"lr":0.0003,"warmup_fraction":0.05,"weight_decay":0.01,"clip":1.0,"dtype":"float32, TF32 disabled","loss":"BCEWithLogits mean over cells then mazes","pos_weight":2.624768496230807,"validation":"original DFS8 1000 at step 1 then every 250; max solved, min loss, earliest exact tie","optimizer":"AdamW, published warmup/cosine"},
+  "features":"original 8 + original 2D sinusoidal positions, row-major cells; graph mask = corridors plus self. Homogeneous batches, no padding.",
+  "seq_mask":{"algorithm":"author overlapping windows stride 8, dense boolean adjacency on maximum 1024, cropped to n×n, all n tokens retained; random 8192 directed pairs without replacement, then 16 global positions sampled from [16,1024), transpose to incoming edges","window":16,"random":8,"global":16,"seed":0,"max_len":1024},
+  "magna":{"alpha":0.15,"feature_dropout":0,"attention_dropout":0,"edge_dropout":0,"internal_ffn_dropout":0.1,"top_k":-1,"upstream":"b37162830b5fe2582316390ca7853b4f30bbd129"},
+  "diffuser":{"alpha":0.1,"hidden_dropout":0,"attention_dropout":0,"upstream":"e6ce388a2e80665a62b609627508b91a74b7ca2c"},
+  "decoding":"per-cell logit >= 0, no forced endpoints, independent original path validator and exact mask",
+  "contrasts":["r32 minus r16","MAGNA-graph minus F4-graph","Diffuser-seq minus F4-seq","F4-mix minus F4-pool8","Wilson minus DFS within each size, paired only by model seed"],
+  "statistics":"mean and sample SD over seeds; paired differences and 95% Student t intervals over common training seeds. Vertex F1 = 2TP/(2TP+FP+FN), aggregated within seed and test cell. No interval for n=1.",
+  "bins":["1-4","5-8","9-16","17-32","33+"],"large_extra_bins":["33-64","65-128","129+"],
+  "archived_controls":{"F4-uniform":"trained uniform r16, secondary r32 on same weights","R64-one":"64 applications of shared one-hop block only; evaluate at its native horizon 64"}
+}

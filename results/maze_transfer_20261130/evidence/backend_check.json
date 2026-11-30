@@ -1,0 +1,52 @@
+{
+  "extended_dense_vs_direct_matrix_power": [
+    {
+      "all_parameter_gradients": true,
+      "forward_max": 1.7763568394002505e-15,
+      "gradient_max": 4.884981308350689e-15,
+      "method": "MAGNA",
+      "r": 16
+    },
+    {
+      "all_parameter_gradients": true,
+      "forward_max": 1.3322676295501878e-15,
+      "gradient_max": 7.105427357601002e-15,
+      "method": "MAGNA",
+      "r": 32
+    },
+    {
+      "all_parameter_gradients": true,
+      "forward_max": 0.0,
+      "gradient_max": 1.3877787807814457e-16,
+      "method": "Diffuser",
+      "r": 16
+    },
+    {
+      "all_parameter_gradients": true,
+      "forward_max": 0.0,
+      "gradient_max": 2.220446049250313e-16,
+      "method": "Diffuser",
+      "r": 32
+    }
+  ],
+  "sequence_masks": {
+    "144": {
+      "edges": 3941,
+      "full_rows": 2,
+      "sha256": "a05e1dde53d995b368bd0556acd9999ff60d5bdc96abb4f386917b1574d3f499",
+      "tokens": 144
+    },
+    "256": {
+      "edges": 7871,
+      "full_rows": 3,
+      "sha256": "f27b7205315f9a3a01c2b18f21be5dd9ddd710515abbb8b5a18d243affc543ed",
+      "tokens": 256
+    },
+    "64": {
+      "edges": 1520,
+      "full_rows": 1,
+      "sha256": "4c06a14c363a6e17a7f499923d81303b40ac59ea268ebb9427df0515f31d607f",
+      "tokens": 64
+    }
+  }
+}

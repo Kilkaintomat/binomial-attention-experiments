@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "all_parameters_and_inputs": true,
+      "hops": 4,
+      "max_abs_forward": 8.881784197001252e-16,
+      "max_abs_gradient": 3.552713678800501e-15,
+      "method": "MAGNA",
+      "upstream_diffuser_hardcoded_five_replaced": false
+    },
+    {
+      "all_parameters_and_inputs": true,
+      "hops": 16,
+      "max_abs_forward": 1.1102230246251565e-15,
+      "max_abs_gradient": 3.1086244689504383e-15,
+      "method": "MAGNA",
+      "upstream_diffuser_hardcoded_five_replaced": false
+    },
+    {
+      "all_parameters_and_inputs": true,
+      "hops": 32,
+      "max_abs_forward": 1.7763568394002505e-15,
+      "max_abs_gradient": 4.440892098500626e-15,
+      "method": "MAGNA",
+      "upstream_diffuser_hardcoded_five_replaced": false
+    },
+    {
+      "all_parameters_and_inputs": true,
+      "hops": 5,
+      "max_abs_forward": 4.440892098500626e-16,
+      "max_abs_gradient": 1.7763568394002505e-15,
+      "method": "Diffuser",
+      "upstream_diffuser_hardcoded_five_replaced": false
+    },
+    {
+      "all_parameters_and_inputs": true,
+      "hops": 16,
+      "max_abs_forward": 4.440892098500626e-16,
+      "max_abs_gradient": 8.881784197001252e-16,
+      "method": "Diffuser",
+      "upstream_diffuser_hardcoded_five_replaced": true
+    },
+    {
+      "all_parameters_and_inputs": true,
+      "hops": 32,
+      "max_abs_forward": 4.440892098500626e-16,
+      "max_abs_gradient": 1.7763568394002505e-15,
+      "method": "Diffuser",
+      "upstream_diffuser_hardcoded_five_replaced": true
+    }
+  ],
+  "device": "cpu",
+  "dgl": "1.1.3",
+  "diffuser_revision": "e6ce388a2e80665a62b609627508b91a74b7ca2c",
+  "dtype": "float64",
+  "files": {
+    "Diffuser/models/diffuser.py": "eddf2c44e4cc51f0c4f3e2ad7292d2309d9ab4667858e6ed781f54cc95887fc6",
+    "Diffuser/models/diffuser_att.py": "37a3a2dcfc110ad7844ff851785aa497be253bc73b9fc39745fa38aaa6634e54",
+    "Diffuser/models/diffuser_utils.py": "abba88cb1b1ff251d5c0cb46b4897d176a05a761e45adef7265b1cfdcea8af50",
+    "Diffuser/models/utils.py": "c5b915e0668341777eeeb483ef3107e336d1a084fc9c9b6a8000ae3176f27a4b",
+    "GNN-MAGNA/MAGNA/MAGNAConv.py": "d884f0ef25ae7c8ee585661b25e0c1e0ddfcd7a7b82763cbfca43b6c80ed590c",
+    "GNN-MAGNA/MAGNA/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "GNN-MAGNA/MAGNA/layernormalization.py": "d5823039f0f10b747a6b8038e820f3431190c2b99047b08db66152b99ef81d16",
+    "GNN-MAGNA/codes/MAGNA.py": "9ce0858614c8b953a490a62eabace0c8815aa794c29049fcb109b926224a887c"
+  },
+  "inputs": "asymmetric directed graph, 7 nodes / 14 edges, nonconstant linear objective",
+  "magna_revision": "b37162830b5fe2582316390ca7853b4f30bbd129",
+  "torch": "2.7.1+cu128"
+}

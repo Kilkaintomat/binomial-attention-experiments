@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-11-30T11:15:13Z",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "memory_total_mib": 24576,
+  "memory_used_mib": 1,
+  "gpu_processes": 0,
+  "driver": "595.99.02",
+  "torch": "2.7.1+cu128",
+  "torch_cuda": "12.8",
+  "cuda_test": "sum(ones((4,4),cuda) @ eye(4,cuda))",
+  "cuda_test_result": 16.0,
+  "ram_total_gib_free_h": 503,
+  "ram_available_gib_free_h": 287,
+  "workspace_disk_total_df_h": "60G",
+  "workspace_disk_available_df_h": "60G"
+}

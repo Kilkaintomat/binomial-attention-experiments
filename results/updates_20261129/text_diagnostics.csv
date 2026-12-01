@@ -1,0 +1,4 @@
+method,variant,seed,steps,evaluation_split,contexts,both_correct_pct,R_then_S_pct,S_then_R_pct,evidence_sha256
+composed,overfit32,11,2000,same 32 training contexts,32,90.625,100.0,90.625,1e1adcbe89611aeb83aac05164b68ecb868e600a68e9ddc8b99e3c973aec7677
+composed,one_relation,11,1000,validation,2000,1.0999999999999999,9.25,9.65,93b9f7bfd9c1dfe7dc15bb90557e64ccc5d8182558e34a8a368c15591286cf20
+onehop,one_relation,11,1000,validation,2000,1.4000000000000001,11.25,10.65,2cd371cc55fafd6aaf14cbea59d91deba2431c41e108f3d873d55b1f04d56fda

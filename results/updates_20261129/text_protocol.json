@@ -1,0 +1,43 @@
+{
+  "status": "frozen before new text test evaluation",
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "methods": [
+    "composed",
+    "onehop",
+    "cached",
+    "refreshed"
+  ],
+  "contexts": {
+    "train": 20000,
+    "validation": 2000,
+    "test": 2000
+  },
+  "queries_per_context": 2,
+  "entities": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "input": "text token streams only, identical shuffled facts and candidate list across both orders; full positional mask with padding excluded",
+  "context_separation": "exact simultaneous-renaming canonical signature of both colored permutation maps, no duplicates across train/val/test",
+  "balancing": "each answer name frequency and each candidate answer position within an entity count differs by at most one per order and split",
+  "primary_metric": "both queries correct per context",
+  "other_metrics": [
+    "accuracy R then S",
+    "accuracy S then R",
+    "same predicted answer fraction"
+  ],
+  "clean_control": "cached/refreshed share all parameters, initialization, per-step LN/V update, hop coefficients, outer residual/FFN; only Q/K recomputation changes. Original composed remains a separate row.",
+  "one_step_equivalence": "outputs and all parameter gradients checked exactly",
+  "checkpoint": "maximum validation both-correct, then minimum CE, earliest exact tie",
+  "optimization": "30000 AdamW updates, batch64 queries, LR.0003, warmup1500 then cosine, clip1, float32 TF32off",
+  "new_tuning_budget": 0,
+  "negative_control": "collapse both query token streams to the first; deterministic pair accuracy must equal zero",
+  "conditional_diagnostic": "if all four main models <=1% pair accuracy on the first completed seed, separately fit one-relation onehop/composed1000steps and overfit32train contexts composed2000steps; do not change main protocol"
+}

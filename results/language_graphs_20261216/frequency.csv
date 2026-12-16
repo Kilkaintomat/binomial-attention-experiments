@@ -1,0 +1,7 @@
+task,selection,n,correct
+drar,original,432,27
+drar,edited,432,332
+metaqa,simple,80,4
+metaqa,medium,80,52
+metaqa,dense,80,52
+metaqa,competitors,80,44

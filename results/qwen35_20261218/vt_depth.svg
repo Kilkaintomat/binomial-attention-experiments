@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="492" viewBox="0 0 1000 492" role="img" aria-labelledby="title desc">
+<title id="title">Точность Qwen3.5-2B на Variable Tracking после LoRA</title>
+<desc id="desc">На двух переходах оба метода дают более 93 процентов правильных ответов. На четырёх переходах остаётся около трети. При восьми переходах точность близка к 25 процентам.</desc>
+<rect width="1000" height="492" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152538">
+<text x="34" y="42" font-size="24" font-weight="bold">Variable Tracking · Qwen3.5-2B с LoRA</text>
+<text x="35" y="73" font-size="17" fill="#526477">Точность на валидации, %</text>
+<rect x="639" y="28" width="19" height="19" fill="#2855a5" rx="3"/><text x="666" y="44" font-size="18">Vanilla</text>
+<rect x="784" y="28" width="19" height="19" fill="#c85a18" rx="3"/><text x="811" y="44" font-size="18">Binomial</text>
+<path d="M578 107 H961 V398 H578Z" fill="#e9eef6"/>
+<line x1="75" x2="961" y1="398.0" y2="398.0" stroke="#cdd8e4"/><text x="60" y="404.0" font-size="16" text-anchor="end">0</text>
+<line x1="75" x2="961" y1="325.5" y2="325.5" stroke="#cdd8e4"/><text x="60" y="331.5" font-size="16" text-anchor="end">25</text>
+<line x1="75" x2="961" y1="253.0" y2="253.0" stroke="#cdd8e4"/><text x="60" y="259.0" font-size="16" text-anchor="end">50</text>
+<line x1="75" x2="961" y1="180.5" y2="180.5" stroke="#cdd8e4"/><text x="60" y="186.5" font-size="16" text-anchor="end">75</text>
+<line x1="75" x2="961" y1="108.0" y2="108.0" stroke="#cdd8e4"/><text x="60" y="114.0" font-size="16" text-anchor="end">100</text>
+<rect x="89" y="115.55" width="42" height="282.45" rx="2" fill="#2855a5"/><text x="110" y="107.55" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">97,4</text>
+<rect x="141" y="114.04" width="42" height="283.96" rx="2" fill="#c85a18"/><text x="162" y="106.04" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">97,9</text>
+<text x="136" y="424" font-size="18" font-weight="bold" text-anchor="middle">1</text>
+<rect x="216" y="123.10" width="42" height="274.90" rx="2" fill="#2855a5"/><text x="237" y="115.10" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">94,8</text>
+<rect x="268" y="126.12" width="42" height="271.88" rx="2" fill="#c85a18"/><text x="289" y="118.12" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">93,8</text>
+<text x="263" y="424" font-size="18" font-weight="bold" text-anchor="middle">2</text>
+<rect x="343" y="212.22" width="42" height="185.78" rx="2" fill="#2855a5"/><text x="364" y="204.22" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">64,1</text>
+<rect x="395" y="210.71" width="42" height="187.29" rx="2" fill="#c85a18"/><text x="416" y="202.71" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">64,6</text>
+<text x="390" y="424" font-size="18" font-weight="bold" text-anchor="middle">3</text>
+<rect x="470" y="301.33" width="42" height="96.67" rx="2" fill="#2855a5"/><text x="491" y="293.33" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">33,3</text>
+<rect x="522" y="307.38" width="42" height="90.62" rx="2" fill="#c85a18"/><text x="543" y="299.38" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">31,2</text>
+<text x="517" y="424" font-size="18" font-weight="bold" text-anchor="middle">4</text>
+<rect x="597" y="322.48" width="42" height="75.52" rx="2" fill="#2855a5"/><text x="618" y="314.48" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">26,0</text>
+<rect x="649" y="325.50" width="42" height="72.50" rx="2" fill="#c85a18"/><text x="670" y="317.50" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">25,0</text>
+<text x="644" y="424" font-size="18" font-weight="bold" text-anchor="middle">8</text>
+<rect x="724" y="307.38" width="42" height="90.62" rx="2" fill="#2855a5"/><text x="745" y="299.38" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">31,2</text>
+<rect x="776" y="317.95" width="42" height="80.05" rx="2" fill="#c85a18"/><text x="797" y="309.95" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">27,6</text>
+<text x="771" y="424" font-size="18" font-weight="bold" text-anchor="middle">16</text>
+<rect x="851" y="311.91" width="42" height="86.09" rx="2" fill="#2855a5"/><text x="872" y="303.91" text-anchor="middle" fill="#2855a5" font-size="15" font-weight="bold">29,7</text>
+<rect x="903" y="317.95" width="42" height="80.05" rx="2" fill="#c85a18"/><text x="924" y="309.95" text-anchor="middle" fill="#c85a18" font-size="15" font-weight="bold">27,6</text>
+<text x="898" y="424" font-size="18" font-weight="bold" text-anchor="middle">32</text>
+<line x1="75" x2="961" y1="325.5" y2="325.5" stroke="#1b2b3c" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="772" y="148" text-anchor="middle" font-size="17" fill="#425878">При случайном выборе</text>
+<text x="772" y="171" text-anchor="middle" font-size="17" fill="#425878">из четырёх цветов — 25%</text>
+<text x="518" y="465" font-size="18" fill="#364861" text-anchor="middle">Число переходов в вопросе</text>
+</g></svg>

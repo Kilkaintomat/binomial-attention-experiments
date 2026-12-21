@@ -1,0 +1,4 @@
+local_blocks,graph_pairs,median_path_edges,max_path_edges,paths_longer_than_blocks,infeasible_pairs,paired_accuracy_upper_bound
+4,512,17,47,445,151,0.705078125
+8,512,17,47,379,99,0.806640625
+16,512,17,47,257,19,0.962890625

@@ -1,0 +1,4 @@
+split,rows,length,cells,ids,unseen,range_new,new_end_count,unseen_at_least_one,both_known,short,short_known,median,end_matches,unique_tokens,shape
+train,10000,581,64,"[128, 191]",0,[],0,0,10000,2803,2803,15.0,True,71,"[10000, 64, 64]"
+dev8,1000,581,64,"[128, 191]",0,[],0,0,1000,288,288,15.0,True,71,"[1000, 64, 64]"
+dev12,1000,1301,144,"[128, 271]",80,"[192, 271]",80,803,197,127,44,29.0,True,151,"[1000, 144, 144]"

@@ -1,0 +1,12 @@
+{
+  "excluded": 4000,
+  "n": 1000,
+  "overlap": 0,
+  "size": 16,
+  "sources": {
+    "dfs16": 1000,
+    "fresh16": 1000,
+    "validation16": 1000,
+    "wilson16": 1000
+  }
+}

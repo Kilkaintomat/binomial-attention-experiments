@@ -1,0 +1,33 @@
+{
+  "equal": {
+    "max_diff": 0.0,
+    "parameters": 199297
+  },
+  "seeds": {
+    "11": {
+      "different_bits": 0,
+      "sha": "bc0800762191c085e81c63826b2bb16afc79511f60692655cd18af57138e5bef",
+      "solved": 0.981
+    },
+    "23": {
+      "different_bits": 0,
+      "sha": "6ee3eb7ba8aa5b862f123244785b1cb9e790278942f4eb2dd131221491a10e8d",
+      "solved": 0.522
+    },
+    "37": {
+      "different_bits": 0,
+      "sha": "ef635d62c764a57ec520ac70ad54e228fd671777787c61cebb83187cac20afe3",
+      "solved": 0.999
+    },
+    "53": {
+      "different_bits": 0,
+      "sha": "8b40e028a4368f2412d5bbe6a338fd5d6fa5ddb4a9dfd99aa94f50de3cca7257",
+      "solved": 1.0
+    },
+    "71": {
+      "different_bits": 0,
+      "sha": "f23d33290feebaf1d66ae732aae75aa89dd5217dd8f460d8e00fde0db58182d4",
+      "solved": 0.882
+    }
+  }
+}

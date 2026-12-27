@@ -1,0 +1,13 @@
+{
+  "excluded": 54000,
+  "n": 1000,
+  "overlap": 0,
+  "size": 12,
+  "sources": {
+    "dfs12": 1000,
+    "fresh12": 1000,
+    "pool12": 50000,
+    "validation12": 1000,
+    "wilson12": 1000
+  }
+}

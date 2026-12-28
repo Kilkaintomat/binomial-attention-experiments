@@ -1,0 +1,13 @@
+seed,depth,order,n,accuracy,pair,split,simple,mode
+11,1,direct,96,1.0,,gate,0,lora
+11,1,shuffle,96,1.0,,gate,0,lora
+11,2,direct,192,0.9947916666666666,0.9895833333333334,gate,0,lora
+11,2,shuffle,192,1.0,1.0,gate,0,lora
+22,1,direct,96,1.0,,gate,0,lora
+22,1,shuffle,96,1.0,,gate,0,lora
+22,2,direct,192,1.0,1.0,gate,0,lora
+22,2,shuffle,192,0.9947916666666666,0.9895833333333334,gate,0,lora
+33,1,direct,96,1.0,,gate,0,lora
+33,1,shuffle,96,1.0,,gate,0,lora
+33,2,direct,192,0.9947916666666666,0.9895833333333334,gate,0,lora
+33,2,shuffle,192,0.9947916666666666,0.9895833333333334,gate,0,lora

@@ -1,0 +1,15 @@
+{
+  "version": "maze-transfer-horizons-v2",
+  "frozen_utc": "2026-11-30T11:28:00Z",
+  "reason": "Owner requested horizons beyond 32 after the original F4 table; extension with a separate confirmation sample.",
+  "original_protocol_sha256_source": "configs/maze_transfer/protocol.json",
+  "model": "F4-graph", "source": "november-20261129-restored", "train_size": 8, "train_horizon": 16,
+  "seeds": [11,23,37,53,71], "sizes": [8,12,16], "horizons": [16,32,64,128,256],
+  "exploratory": ["dfs8","dfs12","dfs16"],
+  "confirmatory": {"fresh8":2026120408,"fresh12":2026120412,"fresh16":2026120416},
+  "generator": "dfs", "count_each": 1000,
+  "exclude": "Every original data split, 100k/50k new pools, Wilson, enriched holdout and all earlier D4 topologies at the same size.",
+  "primary": "complete solved, fresh16, paired r64 minus r32 across the five model seeds, two-sided 95% t interval",
+  "secondary": "r128 minus r64, r256 minus r128 and all new horizons minus r16/r32 at each size. Descriptive secondary intervals without multiplicity adjustment.",
+  "decision": "Report all predeclared horizons and both samples, no test-selected new checkpoint, changing threshold, decoding or retraining."
+}

@@ -1,0 +1,158 @@
+{
+  "base": "876eb49f7fc79c1f8a7b1c054e424e58c4f25067",
+  "release": "maze-transfer-2026-11-30",
+  "er_release": "arr8329-campaign-2026-11-29",
+  "order": [
+    "parity",
+    "A",
+    "C",
+    "short",
+    "B",
+    "D",
+    "E"
+  ],
+  "mandatory_gate": "T=64 ARCHIVED DFS8 identical bits, 5 seeds; r=1 same logits and parameters",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "additional": [
+    83,
+    97,
+    109,
+    127,
+    139
+  ],
+  "endpoints": [
+    "confirm12: scaled 4x32 vs 128x1",
+    "confirm16: scaled 4x32 vs 128x1",
+    "confirm12 & confirm16: original 4x16 vs 64x1"
+  ],
+  "decision": "paired seed t95 lower bound > -5 percentage points; no seed exclusions; separate endpoints, no joint claim",
+  "validation_rule": "Setting common across seeds per size and model. Highest mean solved then micro F1 then first grid entry. Block E is a separate replication and fixed-endpoint pooled n=10.",
+  "grid": {
+    "reach": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "R64": "T",
+    "F4": "r",
+    "MAGNA": {
+      "r": [
+        16,
+        32
+      ],
+      "alpha": [
+        "0.15",
+        "0.15*8/side"
+      ]
+    },
+    "coordinates": [
+      "raw",
+      "7/(side-1)"
+    ],
+    "LoopB": [
+      "extend T only",
+      "extend r only"
+    ]
+  },
+  "eval": {
+    "val": "validation_fixes_20261130/validation{8,12,16}",
+    "confirm": [
+      2026122712,
+      2026122716
+    ],
+    "count": 1000,
+    "threshold": 0,
+    "per_bucket": [
+      "1-4",
+      "5-8",
+      "9-16",
+      "17-32",
+      "33-64",
+      "65+"
+    ]
+  },
+  "train": {
+    "batch": 64,
+    "steps": 30000,
+    "warmup": 1500,
+    "validation_every": 250,
+    "lr": {
+      "R64": 0.001,
+      "F4": 0.0003
+    },
+    "pilot": {
+      "seed": 101,
+      "steps": 3000,
+      "horizon": 30000,
+      "lr": [
+        0.0003,
+        0.001
+      ],
+      "select": "best val8 solved then minimum BCE then smaller LR. Repeat pilot on R64 if any selection differs from 0.001."
+    }
+  },
+  "ER": {
+    "loop": [
+      4,
+      4
+    ],
+    "lr": 0.0003,
+    "reference_lr": "R16-one",
+    "size": [
+      32,
+      64,
+      128
+    ],
+    "factor": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "test": "test_far",
+    "metric": "balanced accuracy",
+    "steps": 30000,
+    "validation_every": 1000
+  },
+  "time": {
+    "batch": [
+      1,
+      64
+    ],
+    "size": [
+      8,
+      12,
+      16,
+      32
+    ],
+    "reach": [
+      64,
+      128
+    ],
+    "raw_forward_extra": [
+      32,
+      256
+    ],
+    "warmup": 20,
+    "reps": 100,
+    "fp32": true,
+    "tf32": false,
+    "checkpoints": "32x32 b64 train common rematerialization",
+    "weights": "Timing before B: Loop-B reuses R64 seed 11 with new coefficients only; no quality inference from timings.",
+    "methods": [
+      "raw",
+      "compile block",
+      "SDPA (R) / 5-slot sparse (F & Loop-B)",
+      "compile plus SDPA or sparse"
+    ],
+    "correctness": "logit difference and mask agreement must be reported; exclude optimized timings below 99.9% mask agreement",
+    "short_rule": "If F4 wins on average validation in equal archived seconds, use 30000 times A100 median raw F4 step as active training cap, cosine in elapsed time, stop after last update at budget, 5 seeds."
+  }
+}

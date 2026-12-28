@@ -1,0 +1,8 @@
+{
+  "purpose":"Post-hoc implementation and representation diagnostics requested after seeing seed 11. No model update or selection.",
+  "validation":"first 256 original DFS 8x8 validation mazes in manifest order, r=16, seed 11",
+  "methods":["MAGNA-graph","Diffuser-seq","F4-graph","F4-seq"],
+  "one_factor_probes":["native","translate both absolute coordinates by +4","+8","for sequences only, reindex unchanged 64 cells as top-left subgrid with row stride 12 or 16 and select the induced positional submask, retaining original features/coordinates and labels"],
+  "implementation_checks":["stock TaskData.batch against transfer features and corridor masks at 8,12,16","embed 8x8 features and identical mask in a larger disconnected canvas, float64 full-block output on original cells","full upstream DGL output/gradients already audited"],
+  "interpretation":"These are controlled sensitivity checks on selected checkpoints and validation examples. They do not decompose the joint OOD test loss or establish possible accuracy after retraining."
+}

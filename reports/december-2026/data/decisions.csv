@@ -1,0 +1,16 @@
+stage,status,evidence
+R1-R4,complete,"paired VT, attention mass, calibrated KIN-TEXT and perplexity"
+R5,complete,"2880 evaluations, minimum accuracy 0.88541667 below 0.90"
+R6,complete,"five paired seeds, freeze and stop controls"
+R7,complete,ten paired seeds including 109
+R8,complete,separate neighbor and self attention
+12a / R9,stopped,"oracle passed, V0 and L D2 accuracy 0.0390625 vs required 0.90"
+R10 (original),audit,checksum verification reported for both prior archives
+13-16,reserve,no new runs confirmed in this series
+17.0,complete,no eligible model
+17.1-17.3,skipped,17.0 gate failed
+18.1,complete,E4 frozen Qwen
+18.2-18.3,skipped,12a gate 2 failed
+19,skipped,"KIN-TEXT gate R3 failed, no long-chain CLUTRR score"
+TM0-TM1,stopped,direct oracle under 0.85 twice
+TM2-TM6,skipped,TM1 gate failed

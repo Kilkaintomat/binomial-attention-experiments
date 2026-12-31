@@ -1,0 +1,8 @@
+D,chains,filler,budget,arm,seed,shuffled,processed
+64,2,noise,8192,large,11,1,480
+64,2,essay,8192,large,11,0,240
+64,2,essay,8192,large,11,1,70
+64,4,noise,8192,large,11,0,70
+4,2,essay,8192,1b,11,0,145
+4,2,essay,8192,1b,22,0,0
+4,2,essay,8192,1b,33,0,0
